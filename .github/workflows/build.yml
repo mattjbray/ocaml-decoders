@@ -42,6 +42,10 @@ jobs:
         uses: ocaml/setup-ocaml@v3
         with:
           ocaml-compiler: ${{ matrix.ocaml-compiler }}
+          # OCaml < 4.11 is only available from the archive repository.
+          opam-repositories: |
+            default: https://github.com/ocaml/opam-repository.git
+            ${{ matrix.ocaml-compiler == '4.08.x' && 'archive: https://github.com/ocaml/opam-repository-archive.git' || '' }}
           opam-depext-flags: --with-test
           allow-prerelease-opam: true
           dune-cache: true
