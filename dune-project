@@ -1,6 +1,7 @@
-(lang dune 3.1)
+(lang dune 3.18)
 (name decoders)
 (generate_opam_files true)
+(maintenance_intent "(latest)")
 (license ISC)
 (authors "Matt Bray <mattjbray@gmail.com>")
 (maintainers "Matt Bray <mattjbray@gmail.com>")
