@@ -8,7 +8,7 @@ homepage: "https://github.com/mattjbray/ocaml-decoders"
 doc: "https://mattjbray.github.io/ocaml-decoders/"
 bug-reports: "https://github.com/mattjbray/ocaml-decoders/issues"
 depends: [
-  "dune" {>= "3.1"}
+  "dune" {>= "3.18"}
   "ocaml" {>= "4.03.0"}
   "decoders" {= version}
   "otoml" {>= "1.0"}
@@ -30,3 +30,4 @@ build: [
   ]
 ]
 dev-repo: "git+https://github.com/mattjbray/ocaml-decoders.git"
+x-maintenance-intent: ["(latest)"]
