@@ -54,7 +54,9 @@ jobs:
   build-32bit:
     # 32-bit platforms have no native compiler on OCaml 5, so this checks
     # that the core package builds with bytecode only (see #75).
-    runs-on: ubuntu-latest
+    # Pinned: Docker on newer runner images can block socketcall, which leaves
+    # 32-bit containers without network access.
+    runs-on: ubuntu-24.04
 
     steps:
       - uses: actions/checkout@v3
